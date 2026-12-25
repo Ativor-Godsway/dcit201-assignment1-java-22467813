@@ -22,12 +22,12 @@ public class VehicleTest {
         }
 
         // A taxi without A/C does not get the 20% increase
-        System.out.println("--- Taxi without A/C ---");
+        System.out.println("Taxi without A/C:");
         Taxi plainTaxi = new Taxi("GW-1122-20", 15.00, false);
         System.out.println(plainTaxi.getDetails());
         System.out.printf("   Fare: GHS %.2f%n", plainTaxi.calculateFare(km));
 
-        System.out.println("--- Inherited getters ---");
+        System.out.println("Inherited getters:");
         IntercityBus bus = new VipBus("GN-5005-24", 32, 60.00, "VIP Jeoun", false);
         System.out.println(bus.getRegistrationNumber() + ", " + bus.getCapacity()
                 + " seats, " + bus.getCompany());

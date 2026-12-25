@@ -22,12 +22,12 @@ public class NotificationTest {
 
         System.out.println("Long SMS has " + longMessage.length() + " characters");
 
-        System.out.println("--- Sending ---");
+        System.out.println("Sending:");
         double total = service.sendAll();
         System.out.printf("Total cost: GHS %.2f%n", total);
 
         // Push and the invalid ones should not appear here
-        System.out.println("--- Scheduling ---");
+        System.out.println("Scheduling:");
         service.scheduleAll("2027-01-15 08:00");
     }
 }
